@@ -26,7 +26,8 @@ public class Task56 {
 				  new EmployeeBasic3(15, "Naveen", 34, 80000, "Male", "Management", "Bangalore", 2012)
 				);
 		Map<String,Double> map = employees.stream().
-				collect(Collectors.groupingBy(e -> e.getDepartment(),Collectors.averagingDouble(e -> e.getSalary())));
+				collect(Collectors.groupingBy(e -> e.getDepartment(),
+						Collectors.averagingDouble(e -> e.getSalary())));
 		System.out.println(map);
 	}
 }

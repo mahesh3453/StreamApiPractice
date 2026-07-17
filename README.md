@@ -7,7 +7,7 @@ This repository contains a collection of Java programs focusing on practicing Ja
 The repository includes:
 - **Employee Tasks:** Basic employee processing, filtering by salary, name, department, etc.
 - **Number & String Manipulations:** Basic filtering, sorting, custom mapping, collectors, and aggregations.
-- **Tasks (01 to 56):** A comprehensive suite of practice tasks covering a wide variety of Stream API use cases.
+- **Tasks (01 to 69):** A comprehensive suite of practice tasks covering a wide variety of Stream API use cases.
 
 ## Key Stream API Concepts Practiced
 

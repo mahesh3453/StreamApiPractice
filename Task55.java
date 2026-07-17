@@ -26,7 +26,7 @@ public class Task55 {
 				  new EmployeeBasic3(15, "Naveen", 34, 80000, "Male", "Management", "Bangalore", 2012)
 				);
 		List<EmployeeBasic3> sortedByNameAndSalary = employees.stream().
-				sorted(Comparator.comparing(e -> ((EmployeeBasic3) e).getEmpName()).thenComparingDouble(e -> ((EmployeeBasic3) e).getSalary())).
+				sorted(Comparator.comparing(e -> ((EmployeeBasic3) e).getDepartment()).thenComparingDouble(e -> ((EmployeeBasic3) e).getSalary())).
 				collect(Collectors.toList());
 		System.out.println(sortedByNameAndSalary);
 	}
